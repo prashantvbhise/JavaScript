@@ -23,26 +23,28 @@ console.log(filteredName);
 
 //2.8 Total and average duration. Find the total with reduce, then calculate the average.
 
-const durations = [12, 8, 20, 15, 5];
+//const durations = [12, 8, 20, 15, 5];
 
-let nDuration = durations.reduce((durations, total) => durations + total, 0);
-console.log(`Total = ${nDuration}, Average = ${nDuration / durations.length}`);
+let newDuration = durations.reduce((durations, total) => durations + total, 0);
+console.log(
+  `Total = ${newDuration}, Average = ${newDuration / durations.length}`,
+);
 
 //2.9 Slowest test. Find the largest duration with reduce.
 
-const durations = [12, 8, 20, 15, 5];
+//const durations = [12, 8, 20, 15, 5];
 let slowest = durations.reduce((slowestSoFar, duration) =>
   Math.max(slowestSoFar, duration),
 );
 console.log(slowest);
 
 //2.10 Chain all three. Take the durations above 10 seconds, convert them to milliseconds, and find their total in one chain.
-const durations = [12, 8, 20, 15, 5];
-const newDuration = durations
+//const durations = [12, 8, 20, 15, 5];
+const newDuration1 = durations
   .filter((durations) => durations > 10)
   .map((durations) => durations * 1000)
   .reduce((durations, total) => durations + total, 0);
-console.log(newDuration);
+console.log(newDuration1);
 
 //2.11 Find the bug.
 let numbers = [1, 2, 3];
